@@ -18,7 +18,7 @@ draft: false
 
 A data engineer opens a pull request that changes the logic in an orders model. That model feeds eleven downstream tables. To test the change properly, she needs to run the whole chain against realistic data and compare the output to production. She has three options, and all of them are bad.
 
-This page covers how branches work for a developer building a sandbox. Where an agent should rehearse a change, across databases, single tables and whole catalogs, is a different decision, covered in [Agent sandboxes: database branches vs Iceberg branches](https://iceberglakehouse.com/posts/agent-sandboxes-database-branches-vs-iceberg-branches/).
+This page covers how branches work for a developer building a sandbox. Where an agent should rehearse a change, across databases, single tables and whole catalogs, is a different decision, covered in [Agent sandboxes: database branches vs Iceberg branches](https://datalakehousehub.com/blog/agent-sandboxes-database-branches-vs-iceberg-branches/).
 
 She can run against production, which nobody allows. She can run against a staging environment, which is a copy of production refreshed weekly at a cost the platform team complains about every quarter, and which is already six days stale. Or she can run against a sample, which finishes fast and proves almost nothing, since the bugs that matter show up in the long tail of real data.
 

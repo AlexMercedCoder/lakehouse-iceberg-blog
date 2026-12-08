@@ -152,3 +152,5 @@ Athena Iceberg tables integrate with:
 - **AWS Lake Formation**: Column, row, and cell-level read permissions on Iceberg tables (Athena does not support DDL on Lake Formation registered Iceberg tables).
 - **Amazon QuickSight**: BI dashboards over Athena Iceberg queries.
 - **Amazon S3 Tables**: Athena queries S3 Tables through the Glue Data Catalog alongside Glue-backed Iceberg tables.
+
+Athena now runs two engines over these tables, and [this decision guide compares the DuckDB-based engine with engine v3](https://datalakehousehub.com/blog/athena-duckdb-engine-vs-engine-v3-iceberg-decision/) on SQL dialect, pricing and Iceberg v3 support.

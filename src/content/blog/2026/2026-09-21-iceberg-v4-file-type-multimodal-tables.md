@@ -157,7 +157,7 @@ Today, the REST catalog spec gives clients two ways to get storage access, selec
 
 **Vended credentials.** The catalog returns short-lived storage credentials scoped to the table's location. The engine uses them to read and write files directly. I walk through this flow in detail in [How Iceberg Catalogs Hand Engines Storage Access](https://iceberglakehouse.com/posts/iceberg-vended-credentials/).
 
-**Remote signing.** The engine sends each storage request to the catalog's signing endpoint, the catalog signs it, and the engine sends the signed request to storage. Credentials never leave the catalog. The [remote signing write-up](https://iceberglakehouse.com/posts/iceberg-remote-signing-regulated-datasets/) covers why regulated teams prefer this model.
+**Remote signing.** The engine sends each storage request to the catalog's signing endpoint, the catalog signs it, and the engine sends the signed request to storage. Credentials never leave the catalog. The [remote signing write-up](https://datalakehousehub.com/blog/iceberg-remote-signing-regulated-datasets/) covers why regulated teams prefer this model.
 
 Both were designed for the table's own files. FILE references break that assumption in two ways. The referenced objects often live outside the table location, in a shared media bucket, so credentials scoped to the table do not cover them. And the consumer of the bytes is frequently not the query engine at all. It is an inference service, a model server, or a browser, and none of those should hold cloud credentials or implement a signing protocol.
 

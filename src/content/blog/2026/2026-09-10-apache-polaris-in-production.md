@@ -476,6 +476,8 @@ The rest is a short list. Bootstrap each realm once and script the object model 
 
 None of that is exotic. It is the same discipline you apply to any system of record, applied to a service that people mistake for infrastructure plumbing because the quickstart is four minutes long. The catalog is the one component whose failure takes every engine with it. Run it accordingly.
 
+For the proposal that extends Polaris beyond Iceberg tables, see [Polaris generic tables and Lance commit coordination](https://iceberglakehouse.com/posts/polaris-generic-tables-lance-commit-coordination/).
+
 ## Keep Going
 
 If this piece was useful, I have written a lot more on catalogs and lakehouse operations. _Apache Polaris: The Definitive Guide_ covers the service end to end, from the object model and RBAC through federation, deployment, and day-two operations, and _Architecting an Apache Iceberg Lakehouse_ covers where the catalog sits in the wider architecture. You can find every book I have written, across lakehouse architecture, Apache Iceberg, Apache Polaris, and AI, at [books.alexmerced.com](https://books.alexmerced.com).

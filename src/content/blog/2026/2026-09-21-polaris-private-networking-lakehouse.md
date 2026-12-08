@@ -43,7 +43,7 @@ The identity path depends on your setup. Polaris has a built-in token endpoint f
 
 The metadata path exists because Polaris reads and writes table metadata files itself during certain operations, such as committing a new metadata file. That traffic is small, but it has to succeed, and storage policies that lock down the bucket must allow it.
 
-I cover how the credential path works internally, including the per-cloud mechanics of scoping and minting, in [Cross-Cloud Credential Vending in Apache Polaris](https://datalakehousehub.com/blog/polaris-cross-cloud-credential-vending). This article stays on the network underneath it.
+I cover how the credential path works internally, including the per-cloud mechanics of scoping and minting, in [Cross-Cloud Credential Vending in Apache Polaris](https://iceberglakehouse.com/posts/polaris-cross-cloud-credential-vending/). This article stays on the network underneath it.
 
 ## Why Vending Changes the Network Design
 
@@ -244,7 +244,7 @@ On Azure, on-premises engines reach storage private endpoints over ExpressRoute 
 
 The control path is simpler. Publish Polaris through the private service mechanism of your cloud, and route on-premises traffic to it over the same private connection.
 
-If your environment has no cloud connection at all, private links are the wrong tool. A fully disconnected deployment, with storage and catalog on-premises, is a different design with its own constraints, which I cover in [Designing Private, Air-Gapped Data Lakehouses](https://datalakehousehub.com/blog/private-air-gapped-data-lakehouses-iceberg-secure-clouds).
+If your environment has no cloud connection at all, private links are the wrong tool. A fully disconnected deployment, with storage and catalog on-premises, is a different design with its own constraints, which I cover in [Designing Private, Air-Gapped Data Lakehouses](https://iceberglakehouse.com/posts/private-air-gapped-data-lakehouses-iceberg-secure-clouds/).
 
 ## Testing the Design
 

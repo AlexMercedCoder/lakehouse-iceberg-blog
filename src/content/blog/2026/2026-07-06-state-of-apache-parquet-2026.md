@@ -175,3 +175,5 @@ Formats are where the industry's real decisions get made, slowly, byte by byte, 
 If you want the kind of foundation that makes these layers legible, from file internals through table formats, catalogs, and the AI workloads reshaping them all, that is what my books are for. I co-authored Apache Iceberg: The Definitive Guide and Apache Polaris: The Definitive Guide for O'Reilly, with further titles on lakehouse architecture, data engineering, and agentic analytics.
 
 Browse the full collection of my books on data and AI at [books.alexmerced.com](https://books.alexmerced.com).
+
+The security side of that picture now has a written policy of its own, covered in [Parquet's security model and untrusted files](https://iceberglakehouse.com/posts/parquet-security-model-untrusted-files/).

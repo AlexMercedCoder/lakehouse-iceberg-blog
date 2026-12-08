@@ -224,3 +224,5 @@ For a comprehensive treatment of Apache Iceberg, open table format design, and m
 Browse Alex's other data engineering and analytics books at [books.alexmerced.com](https://books.alexmerced.com).
 
 Dremio provides native Iceberg V3 query support with automated reflection acceleration across your Iceberg tables. Try it free at [dremio.com/get-started](https://www.dremio.com/get-started).
+
+This page covers the mechanism, meaning how Iceberg stores updates and deletes. The decision side, meaning when to let a managed service do the replication instead of running CDC yourself, is in [managed database-to-Iceberg replication vs self-run CDC](https://datalakehousehub.com/blog/managed-database-replication-vs-self-run-cdc-iceberg/).

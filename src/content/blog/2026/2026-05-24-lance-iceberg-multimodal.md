@@ -340,3 +340,5 @@ For comprehensive guidance on lakehouse architecture for AI workloads, open tabl
 Browse Alex's other data engineering and analytics books at [books.alexmerced.com](https://books.alexmerced.com).
 
 Dremio provides unified SQL access to your Iceberg lakehouse with query acceleration and multi-engine governance. Try it free at [dremio.com/get-started](https://www.dremio.com/get-started).
+
+The catalog side of that split is being worked out in [Polaris generic tables and Lance commit coordination](https://iceberglakehouse.com/posts/polaris-generic-tables-lance-commit-coordination/), which would put the catalog in the version path for Lance datasets.

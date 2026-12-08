@@ -110,6 +110,8 @@ The thread drew sustained engagement through the spring from a wide slice of the
 
 Add the long-standing companion idea of storing manifests in Parquet rather than Avro, so metadata reads get column pruning like data reads, and you can see the full shape: a metadata layer that is columnar, structured, incrementally committed, and slim at the top. Each proposal is votable on its own. Together they are one redesign.
 
+One of those threads has moved from discussion to proposal since this piece ran: [making metadata.json optional in storage and letting the REST catalog own table state](https://iceberglakehouse.com/posts/optional-metadata-json-iceberg-rest-catalog-source-of-truth/) covers what that changes for the commit path, backups and portability.
+
 ## The Hottest Thread of the Season: Efficient Column Updates
 
 If you sort this spring's dev list by message volume, one discussion towers over the rest: efficient column updates in Iceberg. It has drawn more replies than any v4 thread, and the reason is that it sits on a genuinely contested design boundary.

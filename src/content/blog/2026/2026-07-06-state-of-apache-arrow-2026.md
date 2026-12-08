@@ -188,3 +188,5 @@ The state of Arrow in 2026 is that the agreement won so completely it became amb
 If you want to build the kind of understanding that lets you see through the stack this way, from memory formats through table formats through the catalogs and engines above them, that is exactly what I write books for. I co-authored Apache Iceberg: The Definitive Guide and Apache Polaris: The Definitive Guide for O'Reilly, and my other titles cover lakehouse architecture, data engineering, and the agentic analytics wave now reshaping all of it.
 
 Browse the full collection of my books on data and AI at [books.alexmerced.com](https://books.alexmerced.com).
+
+On the compute side, [decimal division in Arrow](https://iceberglakehouse.com/posts/arrow-decimal-division-truncation-vs-rounding/) is the open question, because arrow-rs truncates quotients at a different result scale than Arrow C++ and Spark rounds them.

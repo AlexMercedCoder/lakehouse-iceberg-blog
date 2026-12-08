@@ -159,7 +159,7 @@ All of this is still in flight. The pull requests are under review, the layering
 
 ## What Each Layer Means for AI Agents
 
-The Ossie debate was framed around BI tools, because BI vendors are the implementers the standard has to win. AI agents are now a second class of consumer, and they change the trade-offs in interesting ways. I cover the broader case for putting a governed semantic layer between agents and data in [Why Agentic AI Needs a Governed Semantic Layer Behind the Model Context Protocol](https://datalakehousehub.com/blog/mcp-governed-semantic-layer). Here the question is narrower: which query surface should an agent use?
+The Ossie debate was framed around BI tools, because BI vendors are the implementers the standard has to win. AI agents are now a second class of consumer, and they change the trade-offs in interesting ways. I cover the broader case for putting a governed semantic layer between agents and data in [Why Agentic AI Needs a Governed Semantic Layer Behind the Model Context Protocol](https://iceberglakehouse.com/posts/mcp-governed-semantic-layer/). Here the question is narrower: which query surface should an agent use?
 
 **The dimensional interface fits agents that should not write joins.** A Layer 3 query is a small structured object: measures, dimensions, filters, order, limit. That is an ideal shape for a tool call. An agent calling a Model Context Protocol (MCP) tool with that schema has a small, well-typed space to fill, and every value it can choose is a name from the model. It cannot invent a join path. It cannot pick the wrong join type. The class of error from the opening of this article, a valid join that inflates numbers, is outside the space of things it can express.
 

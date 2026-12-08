@@ -388,6 +388,8 @@ Then decide whether prefix-scoped access for a few minutes is tight enough for y
 
 The version of this worth aiming at: no engine in your platform has a storage credential of its own, and the catalog can tell you who read what, when, and under whose grant.
 
+A related deprecation removes the last table-scoped token channel: [the token and RFC 8693 keys in LoadTableResult config are being deprecated](https://iceberglakehouse.com/posts/iceberg-rest-table-config-token-deprecation/), leaving identity to the catalog session.
+
 ## Keep Going
 
 If this piece was useful, I have written a lot more on catalogs, security, and lakehouse architecture. _Apache Polaris: The Definitive Guide_ covers the catalog layer end to end, including RBAC, storage configuration, and credential delegation in practice, and _Apache Iceberg: The Definitive Guide_ covers the table format and REST protocol underneath it. You can find every book I have written, across lakehouse architecture, Apache Iceberg, Apache Polaris, and AI, at [books.alexmerced.com](https://books.alexmerced.com).

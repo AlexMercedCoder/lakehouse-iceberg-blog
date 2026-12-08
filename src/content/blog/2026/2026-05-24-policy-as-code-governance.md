@@ -346,3 +346,5 @@ For comprehensive guidance on lakehouse governance, Iceberg access control, and 
 Browse Alex's other data engineering and analytics books at [books.alexmerced.com](https://books.alexmerced.com).
 
 Dremio provides fine-grained column and row-level governance across your Iceberg lakehouse with native RBAC and Catalog-level policies. Try it free at [dremio.com/get-started](https://www.dremio.com/get-started).
+
+Policy as code answers where rules are defined and versioned. [Policy that travels with the data](https://datalakehousehub.com/blog/policy-that-travels-with-the-data-lakehouse-enforcement/) answers where they are enforced, and what each placement lets a second engine skip.

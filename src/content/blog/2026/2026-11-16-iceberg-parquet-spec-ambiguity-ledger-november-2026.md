@@ -263,6 +263,8 @@ Most spec ambiguity hides until a table built by one tool is read by another. Th
 
 None of these is a crisis for a typical table. Each one is a real wrong answer for a specific table, and the fix pattern is the same every time: pick one reading, write it plainly, add a test value or fixture that fails the others, and ship the fixes. Run the checks above against your own stack, and watch this page for the next edition.
 
+The same ledger treatment now covers Ossie's portable dialect, where [the December 2026 OSSIE_SQL_2026 function semantics ledger](https://iceberglakehouse.com/posts/ossie-sql-2026-function-semantics-ledger-december-2026/) records the GREATEST, DAYOFWEEK and sub-second rulings and the engines that already match them. Arithmetic has the same gap: [decimal division in Apache Arrow](https://iceberglakehouse.com/posts/arrow-decimal-division-truncation-vs-rounding/) is the current example, where arrow-rs truncates quotients that Arrow C++ and Spark handle differently.
+
 ## Keep Going
 
 If this piece was useful, I have written a lot more on how Iceberg and Parquet fit together at the spec level. _Apache Iceberg: The Definitive Guide_ (O'Reilly) covers schemas, field IDs, partition transforms, and how readers resolve data files. You can find every book I have written, across lakehouse architecture, Apache Iceberg, Apache Polaris, and AI, at [books.alexmerced.com](https://books.alexmerced.com).

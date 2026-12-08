@@ -414,6 +414,8 @@ The same business metric defined four ways in four tools is the default state of
 
 What exists today is a registry. What the community is arguing about is how the document is represented on the wire (nearly settled on direct Ossie JSON) and what the end-to-end consumer flow should be (still open, and rightly raised as a blocker for calling it beta). A team that writes its models in Ossie now, keeps every expression in ANSI SQL, fills in the AI context, and puts certification in a custom extension has the durable asset in hand and can plug it into the catalog when the discovery story lands. That is the right posture for a standard at this stage: adopt the format, watch the integration, and keep the adapter thin.
 
+The interchange format now has a wire protocol as well: [the Ossie REST API beta in 0.3.0-incubating](https://iceberglakehouse.com/posts/ossie-rest-api-beta-etag-if-match/) covers model CRUD, ETag and If-Match concurrency, and how a catalog like Polaris mounts it.
+
 ## Keep Going
 
 If this piece was useful, I have written a lot more on semantic layers, Apache Polaris, and the catalog as the control plane of the lakehouse. _Apache Polaris: The Definitive Guide_ (O'Reilly) covers the entity model, RBAC, and extension points that the Semantic Model API builds on. You can find every book I have written, across lakehouse architecture, Apache Iceberg, Apache Polaris, and AI, at [books.alexmerced.com](https://books.alexmerced.com).

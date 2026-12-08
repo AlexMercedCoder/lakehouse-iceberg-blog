@@ -166,3 +166,5 @@ DuckDB is extremely competitive with full distributed engines for single-machine
 - **1TB+**: Use distributed engines (Dremio, Trino, Spark) for full-scale production analytics.
 
 For exploratory analysis, model validation, and development workflows on Iceberg tables, DuckDB is the right tool. For production-scale analytics serving dashboards or AI agents, Dremio's Intelligent Query Engine provides the performance, governance, and AI integration needed.
+
+DuckDB also runs inside a managed service now, compared against Athena engine v3 in [this engine decision guide](https://datalakehousehub.com/blog/athena-duckdb-engine-vs-engine-v3-iceberg-decision/).

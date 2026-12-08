@@ -81,7 +81,7 @@ The second is remote signing. Polaris holds the storage secret itself and signs 
 
 Either way, the credential TTL should be short, on the order of minutes rather than hours, and the engine should request creds per table load rather than holding them for the life of the process. And whichever pattern you choose, write it down. The next engineer to debug a permissions failure needs to know whether the key came from a bucket policy or a signing service, because the diagnostic path is completely different.
 
-If you are running Polaris behind internal load balancers rather than a public endpoint, the networking details are worth reading before the first deployment: [Keeping Lakehouse Traffic Off the Public Internet With Apache Polaris](https://datalakehousehub.com/blog/polaris-private-networking-lakehouse/) covers the service exposure and ingress choices.
+If you are running Polaris behind internal load balancers rather than a public endpoint, the networking details are worth reading before the first deployment: [Keeping Lakehouse Traffic Off the Public Internet With Apache Polaris](https://iceberglakehouse.com/posts/polaris-private-networking-lakehouse/) covers the service exposure and ingress choices.
 
 Metadata itself needs protection. Schemas, table names, column names, tags, lineage, and statistics can reveal sensitive information without ever exposing a row. A column called `referral_source_oncology` is a finding on its own. Treat metadata as part of the security model, not as harmless decoration, and apply the same classification review to semantic definitions and metric names that you apply to tables.
 
@@ -105,7 +105,7 @@ Semantic assets should carry classification metadata. A metric may be broadly vi
 
 This is also how secure lakehouses support AI without exposing raw sensitive data. Agents work through curated metrics, governed views, and narrow tools, while raw data inspection stays limited to approved workflows with named humans in them. The semantic layer becomes the contract between the data platform team and every downstream consumer, human or machine, and it is the artifact auditors can actually read.
 
-The hybrid version of this problem, where metadata is public but data stays private, is covered in [Hybrid Lakehouse Design for Regulated Markets](https://datalakehousehub.com/blog/hybrid-lakehouse-regulated-markets-on-prem-public-metadata/), which is a common pattern when a central team needs visibility without custody of the rows.
+The hybrid version of this problem, where metadata is public but data stays private, is covered in [Hybrid Lakehouse Design for Regulated Markets](https://iceberglakehouse.com/posts/hybrid-lakehouse-regulated-markets-on-prem-public-metadata/), which is a common pattern when a central team needs visibility without custody of the rows.
 
 ## Agents and Models Inside the Boundary
 

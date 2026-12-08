@@ -107,3 +107,5 @@ SELECT * FROM TABLE(table_snapshot('db.orders'));
 -- Trino: snapshot inspection
 SELECT * FROM "orders$snapshots";
 ```
+
+For the proposal that would remove this file from the commit path, see [Optional metadata.json in Apache Iceberg: what changes when the REST catalog becomes the source of truth](https://iceberglakehouse.com/posts/optional-metadata-json-iceberg-rest-catalog-source-of-truth/).
